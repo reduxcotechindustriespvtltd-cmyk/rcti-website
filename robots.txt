@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Disallow: /utility-pages/
+Disallow: /contact/
+
+# Sitemap
+Sitemap: https://reduxcotech.com/sitemap.xml
+
+# Crawl-delay
+Crawl-delay: 1
+
+# Disallow common development files
+Disallow: /*.json$
+Disallow: /functions/

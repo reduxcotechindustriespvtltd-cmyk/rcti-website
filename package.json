@@ -1,0 +1,13 @@
+{
+  "name": "rcti",
+  "version": "1.0.0",
+  "description": "RCTI Website with Calendar Booking",
+  "main": "index.html",
+  "scripts": {},
+  "dependencies": {
+    "nodemailer": "^6.9.7"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

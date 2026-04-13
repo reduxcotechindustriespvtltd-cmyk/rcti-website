@@ -1,0 +1,10 @@
+{
+  "smtp_host": "smtp.gmail.com",
+  "smtp_port": "587",
+  "smtp_secure": "false",
+  "smtp_user": "reduxcotechindustriespvtltd@gmail.com",
+  "smtp_pass": "zsenwkzaegzrmeln",
+  "admin_email": "devanshsaxena1019@gmail.com",
+  "smtp_from_email": "reduxcotechindustriespvtltd@gmail.com",
+  "smtp_from_name": "REDUX CO TECH INDUSTRIES PVT. LTD."
+}

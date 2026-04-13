@@ -1,0 +1,20 @@
+{
+  "rewrites": [
+    {
+      "source": "/case-studies",
+      "destination": "/case-studies/index.html"
+    },
+    {
+      "source": "/case-studies/(.*)",
+      "destination": "/case-studies/$1.html"
+    },
+    {
+      "source": "/services/(.*)",
+      "destination": "/services/$1/index.html"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/$1"
+    }
+  ]
+}
